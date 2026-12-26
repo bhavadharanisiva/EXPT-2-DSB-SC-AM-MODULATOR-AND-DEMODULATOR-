@@ -40,11 +40,21 @@ after demodulation.
  Verify the generated waveform using Tabulation and Model Waveform 
 # TABULATION
 
+<img width="806" height="376" alt="WhatsApp Image 2026-12-26 at 19 05 51" src="https://github.com/user-attachments/assets/9202a3ae-c22b-4d2e-a3ee-09a6195e60e2" />
+
 
 # CALCULATION
 
+<img width="806" height="827" alt="WhatsApp Image 2026-12-26 at 19 06 17" src="https://github.com/user-attachments/assets/d538a183-e5aa-4a7e-848d-898565d65642" />
 
-# MODEL GRAPH
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-26 at 19 06 47" src="https://github.com/user-attachments/assets/ec076df8-9fb8-4ee4-a66c-5e354f462334" />
+
+
+# OUTPUT GRAPH
+
+<img width="913" height="1280" alt="WhatsApp Image 2026-12-26 at 19 06 47 (1)" src="https://github.com/user-attachments/assets/c7314c9e-a614-4106-95e1-c54945f19782" />
 
 # RESULT
+
+<img width="1280" height="599" alt="WhatsApp Image 2026-12-26 at 19 06 57" src="https://github.com/user-attachments/assets/a4a17d46-9cfe-41d6-b229-68f19a1c05d1" />
 
